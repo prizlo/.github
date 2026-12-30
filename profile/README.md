@@ -4,7 +4,7 @@ Turn any backend repository into a **\$0/month, GitHub-Team-gated Web API UI, st
 
 Zero OpenAPI specs. Zero Docker or PostgreSQL servers. Zero SaaS paywalls.
 
-[**Try the 5-Second Browser Sandbox**](https://peeko.pages.dev) · [**Sponsor Peeko**](https://peeko.pages.dev/sponsors)
+[**Try the 5-Second Browser Sandbox**](https://trypeeko.pages.dev) · [**Sponsor Peeko**](https://trypeeko.pages.dev/sponsors)
 
 ## Ecosystem
 
@@ -36,4 +36,4 @@ Peeko is 100% MIT open source and funded purely by sponsorships. No per-seat lim
 | **Gold Ecosystem Partner** | \$1,000 / mo | Top hero logo + "1-Click Deploy on X" button in CLI & docs |
 | **Platinum / Title Partner** | \$2,500 / mo | Exclusive sandbox header + README + monthly YouTube mention |
 
-View live metrics and open slots at [`peeko.pages.dev/sponsors`](https://peeko.pages.dev/sponsors).
+View live metrics and open slots at [`trypeeko.pages.dev/sponsors`](https://trypeeko.pages.dev/sponsors).
