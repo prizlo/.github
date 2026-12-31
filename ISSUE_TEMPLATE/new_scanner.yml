@@ -1,5 +1,5 @@
 name: New Framework Scanner Request
-description: Request or propose a new PeekoScanner adapter (NestJS, Hono, Go Gin, Django, etc.)
+description: Request or propose a new PrizloScanner adapter (NestJS, Hono, Go Gin, Django, etc.)
 title: "[scanner]: "
 labels: ["enhancement", "scanner"]
 body:
@@ -22,5 +22,5 @@ body:
     attributes:
       label: Priority Funding (Optional)
       options:
-        - label: "I am willing to fund priority development via Polar.sh (https://polar.sh/usepeeko)"
-        - label: "I am interested in contributing a PR implementing PeekoScanner"
+        - label: "I am willing to fund priority development via Polar.sh (https://polar.sh/prizlo)"
+        - label: "I am interested in contributing a PR implementing PrizloScanner"
