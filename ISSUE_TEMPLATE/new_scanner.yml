@@ -22,5 +22,5 @@ body:
     attributes:
       label: Priority Funding (Optional)
       options:
-        - label: "I am willing to fund priority development via Polar.sh (https://polar.sh/prizlo)"
+        - label: "I am willing to sponsor priority development via GitHub Sponsors (https://github.com/sponsors/dineshsingh1)"
         - label: "I am interested in contributing a PR implementing PrizloScanner"

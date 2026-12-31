@@ -10,7 +10,7 @@ To keep solo maintenance sustainable and fast:
   1. `Express` (with `Zod` / `Joi`)
   2. `Next.js App Router` (`app/api/**/route.ts` with `Zod`)
   3. `FastAPI` (with `Pydantic BaseModel`)
-- **Community & Funded Scanners:** Additional frameworks (NestJS, Hono, Fastify, Go Gin, Django, Laravel, Spring Boot) are welcomed as pull requests implementing the `PrizloScanner` interface, or prioritized through funded issues on [Polar.sh](https://polar.sh/prizlo).
+- **Community & Funded Scanners:** Additional frameworks (NestJS, Hono, Fastify, Go Gin, Django, Laravel, Spring Boot) are welcomed as pull requests implementing the `PrizloScanner` interface, or prioritized through [GitHub Sponsors](https://github.com/sponsors/dineshsingh1).
 
 ## Rules for `@prizlo/core` and `@prizlo/contract`
 
